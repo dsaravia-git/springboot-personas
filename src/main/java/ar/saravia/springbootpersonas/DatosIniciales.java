@@ -1,5 +1,6 @@
 package ar.saravia.springbootpersonas;
 
+import ar.saravia.springbootpersonas.entity.Persona;
 import ar.saravia.springbootpersonas.repository.PersonaRepository;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
@@ -16,8 +17,8 @@ public class DatosIniciales implements CommandLineRunner {
     @Override
     public void run(String... args) {
 
-        System.out.println(
-                "Cantidad de personas: "+ personaRepository.count()
-        );
+        personaRepository.deleteById(35);
+        System.out.println("Persona Borrada");
+
     }
 }
